@@ -1,0 +1,16 @@
+# Private local browser/session data and temporary outputs are not travel context.
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.local/
+private/
+browser-profile/
+qso-cdp-profile/
+*.har
+cookies*.json
+credentials*.json
+tokens*.json
+*.log

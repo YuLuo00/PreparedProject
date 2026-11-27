@@ -1,0 +1,135 @@
+{
+  "importDate": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "kind": "Copy, not move; local archive, not fresh fare verification",
+  "files": [
+    {
+      "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\backups\\before-cleanup-20261012-150611\\Japan-Trip-2026-Christmas.md",
+      "destination": "trip/backups/before-cleanup-20261012-150611/Japan-Trip-2026-Christmas.md",
+      "bytes": 58398,
+      "sha256": "30103acb9894657d87e1beebe68db9f9f86ae1bf8ccc3ca0de5fc22d96963a24",
+      "copyMatches": true,
+      "repositorySha256": "c586744eef6527b5b735ab362f9f9864d25bc2d7a203e0b1adad2ac9cc4d5c1b",
+      "normalization": "Only repair the archived relative skill link to ../../flight-fare-search/SKILL.md; original source unchanged."
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\backups\\before-cleanup-20261012-150611\\Japan-Trip-Route-Map.svg",
+      "destination": "trip/backups/before-cleanup-20261012-150611/Japan-Trip-Route-Map.svg",
+      "bytes": 22322,
+      "sha256": "68dbfc48bc005848b8df99aea222fc7828fa34a335a072cdb8aa53d0970b4d27",
+      "copyMatches": true
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\flight-3U3961-20261123.png",
+      "destination": "trip/flight-3U3961-20261123.png",
+      "bytes": 161002,
+      "sha256": "1a785547201236e5c283792b2e4ccf48e80cf4490a30a10258b50306262dc4b9",
+      "copyMatches": true
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\flight-3U3962-20261123.png",
+      "destination": "trip/flight-3U3962-20261123.png",
+      "bytes": 161041,
+      "sha256": "35b2320c5ac75afc2cdeacc0174e0570a8d20d69c58735a6723f706add72580e",
+      "copyMatches": true
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\flight-3U3962-refund-20261123.png",
+      "destination": "trip/flight-3U3962-refund-20261123.png",
+      "bytes": 203700,
+      "sha256": "2a75649c837a7f5ffd10c10c9a46ba589f6dd3b435b51f3ced68c466e285e77f",
+      "copyMatches": true
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\Flight-Fares-20261123.md",
+      "destination": "trip/Flight-Fares-20261123.md",
+      "bytes": 5885,
+      "sha256": "e9f885aaa0d2895c2dc1608a69e10ff9c4b28a4242b989530998c1e333ba0eb0",
+      "copyMatches": true
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\flight-fare-search\\SKILL.md",
+      "destination": "trip/flight-fare-search/SKILL.md",
+      "bytes": 4070,
+      "sha256": "f8eb150aa99876fde9175136aac8c46684c7f37790d80387579d9ccea36e92cc",
+      "copyMatches": true
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\Hotel-Route-20261123.md",
+      "destination": "trip/Hotel-Route-20261123.md",
+      "bytes": 9843,
+      "sha256": "b32debd2465408a365e6193037e9e1938588e5584c614ac1018dc7897c3840cb",
+      "copyMatches": true
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\Hotel-Route-20261124.md",
+      "destination": "trip/Hotel-Route-20261124.md",
+      "bytes": 11814,
+      "sha256": "3846f69606f19f7d5f7eb478411753887917a62a2eacf3fc4e48916db23eda07",
+      "copyMatches": true
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\Japan-Trip-2026-Christmas.md",
+      "destination": "trip/Japan-Trip-2026-Christmas.md",
+      "bytes": 66255,
+      "sha256": "0b1d1d5844bcd116b9cf914cad72ede8ac3491c7261ea6864099097c5070b95a",
+      "copyMatches": true
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\Japan-Trip-Route-Map.svg",
+      "destination": "trip/Japan-Trip-Route-Map.svg",
+      "bytes": 22261,
+      "sha256": "78356f4a97c27325121b37b6e9ba1b6c35d7b773b611e98aedb74ca5a49193a9",
+      "copyMatches": true
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\Japan-Trip-Tokyo-Detail-Map.png",
+      "destination": "trip/Japan-Trip-Tokyo-Detail-Map.png",
+      "bytes": 1391692,
+      "sha256": "3f9cd4b9addedd3ef1147770306c7bb32661718ea783f02cc8e6abb27f80d045",
+      "copyMatches": true
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\Japan-Trip-Tokyo-Detail-Map.svg",
+      "destination": "trip/Japan-Trip-Tokyo-Detail-Map.svg",
+      "bytes": 1737593,
+      "sha256": "d5ae7ce989a396cf7f2d2642652bbe2e60e24fd771bbec05d0162f778dd0bae7",
+      "copyMatches": true
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\kayak-20261123-nrt-tfu.png",
+      "destination": "trip/kayak-20261123-nrt-tfu.png",
+      "bytes": 99243,
+      "sha256": "80b42b22fc838027e311b71e264ad5c03903170d14daf4bbc1657b400449dff7",
+      "copyMatches": true
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\Tokyo-First-Budget-20261123.md",
+      "destination": "trip/Tokyo-First-Budget-20261123.md",
+      "bytes": 25667,
+      "sha256": "b04c1285c402bec542bdd3ae9c57d3d9f5d03381eb2677d5949725ff0b6c82fd",
+      "copyMatches": true
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\flight-fare-search\\SKILL.md",
+      "destination": "skills/flight-fare-search/SKILL.md",
+      "bytes": 4070,
+      "sha256": "f8eb150aa99876fde9175136aac8c46684c7f37790d80387579d9ccea36e92cc",
+      "copyMatches": true
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\_debugChrome\\SKILL-DebugChrome.md",
+      "destination": "skills/debug-chrome/SKILL.md",
+      "bytes": 10640,
+      "sha256": "76468b867690ced02b3629cd7361a1f06560d9e48f62937e59c25fe89ab99b84",
+      "copyMatches": true
+    },
+    {
+      "source": "C:\\Users\\yubizhan\\output\\travel_cdp_probe.py",
+      "destination": "tools/travel_cdp_probe.py",
+      "bytes": 2802,
+      "sha256": "807d5ca45d2e8b5c9b4a9a54611c3eac546e14caa2560339c3f4c684ec760f34",
+      "copyMatches": true
+    }
+  ]
+}
