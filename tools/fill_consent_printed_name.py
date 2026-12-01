@@ -14,6 +14,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('document', type=pathlib.Path)
     parser.add_argument('application', type=pathlib.Path)
+    parser.add_argument('--layout-reference', type=pathlib.Path, required=True,
+                        help='Unmodified consent document for restoring the label row')
     args = parser.parse_args()
     with pymupdf.open(args.application) as pdf:
         fields = {w.field_name: w.field_value for w in pdf[0].widgets()}
@@ -32,13 +34,23 @@ def main():
         raise ValueError('Printed-name row not found uniquely')
     match = matches[0]
     row = match.group()
-    opening = row[:row.index('>') + 1]
-    props = re.search(r'<w:pPr>.*?</w:pPr>', row, re.S).group()
-    base = '<w:rFonts w:ascii="SimSun" w:eastAsia="SimSun" w:hAnsi="SimSun"/><w:sz w:val="30"/><w:szCs w:val="30"/>'
-    def run(text, underline=False):
-        return '<w:r><w:rPr>' + base + '<w:u w:val="' + ('single' if underline else 'none') + '"/></w:rPr><w:t xml:space="preserve">' + escape(text) + '</w:t></w:r>'
-    replacement = opening + props + run('\u59d3\u540d\uff08\u6253\u5370\uff09 ') + run('  ' + name + '  ', True) + run('      \u7b7e\u540d __________') + '</w:p>'
-    updated = (xml[:match.start()] + replacement + xml[match.end():]).encode('utf-8')
+    with zipfile.ZipFile(args.layout_reference) as reference:
+        reference_xml = reference.read('word/document.xml').decode('utf-8')
+    reference_rows = list(re.finditer(r'<w:p\b[^>]*>.*?</w:p>', reference_xml, re.S))
+    reference_label = [m for m in reference_rows if '\u59d3\u540d\uff08\u6253\u5370' in m.group() and '\u7b7e\u540d' in m.group()]
+    if len(reference_label) != 1:
+        raise ValueError('Reference label not found uniquely')
+    next_row = paragraphs[paragraphs.index(match) + 1]
+    line = next_row.group()
+    first_text = re.search(r'(<w:t\b[^>]*>)( *)(</w:t>)', line)
+    if first_text is None or len(first_text.group(2)) < 2 * len(name):
+        raise ValueError('Existing underline is not blank or too short')
+    # Chinese glyphs occupy two half-width spaces in the existing SimSun line.
+    remaining = len(first_text.group(2)) - 2 * len(name)
+    content = ' ' * (remaining // 2) + name + ' ' * (remaining - remaining // 2)
+    new_line = line[:first_text.start()] + first_text.group(1) + escape(content) + first_text.group(3) + line[first_text.end():]
+    updated = (xml[:match.start()] + reference_label[0].group() +
+               xml[match.end():next_row.start()] + new_line + xml[next_row.end():]).encode('utf-8')
     backup_dir = pathlib.Path(tempfile.mkdtemp(prefix='visa-consent-backup-'))
     shutil.copy2(args.document, backup_dir / args.document.name)
     temporary = args.document.with_suffix('.working.docx')
@@ -53,7 +65,7 @@ def main():
         temporary.replace(args.document)
     finally:
         temporary.unlink(missing_ok=True)
-    print('PASS: printed name populated; right signature blank; only target paragraph changed.')
+    print('PASS: label restored; name placed on first existing left underline; right signature and remaining lines preserved.')
     print('Backup:', backup_dir)
 
 
