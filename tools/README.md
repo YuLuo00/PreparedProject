@@ -35,6 +35,8 @@ python tools/fix_pdf_birth_date_limit.py "原申请表.pdf" "申请表-出生日
 
 ## PDF表单显示修复（2026-12-01）
 
+2026-12-01补充：日期修复工具增加 `--include-expiry`，同时修复出生日期与护照有效日期的8字符限制（含XFA模板），其余输入值和页面显示保持一致。用户明确指定原名申请表为准并授权原地修复；先保存本地备份，再用已验证的输出替换原路径。备份及已填写PDF含个人信息，不纳入Git。修复只调整字符限制，日期分隔符和内容仍由用户填写。
+
 [fix_pdf_form_appearance.py](fix_pdf_form_appearance.py) 使用本机 PyMuPDF 和 Windows 宋体，将已保存的文字生成带中文字体的显示层；原PDF缺少 AcroForm 时补回表单登记、原有字段分组及字体设置。保留输入值，可另生成固化当前内容的打印副本。
 
 ```powershell
