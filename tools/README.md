@@ -33,7 +33,17 @@ python tools/fix_pdf_birth_date_limit.py "原申请表.pdf" "申请表-出生日
 
 必须指定尚不存在的输出文件。填写后的申请表含个人信息，保留本地即可，不纳入 Git 提交。来源：2026-12-01检查旅行社提供的申请表，出生日期栏及其 XFA 模板均设为8字符，而日期提示为日/月/年。待办：使用修正版填写并在打印预览中核对完整日期。
 
-## 仓库资料验证命令
+## PDF表单显示修复（2026-12-01）
+
+[fix_pdf_form_appearance.py](fix_pdf_form_appearance.py) 使用本机 PyMuPDF 和 Windows 宋体，将已保存的文字生成带中文字体的显示层；原PDF缺少 AcroForm 时补回表单登记、原有字段分组及字体设置。保留输入值，可另生成固化当前内容的打印副本。
+
+```powershell
+python tools/fix_pdf_form_appearance.py "原表.pdf" "表单-显示修复版.pdf" --print-output "表单-当前填写打印版.pdf"
+```
+
+输出路径必须尚不存在。来源：2026-12-01检查已保存的紧急联系人表，姓名、关系字段有值，但显示层为空且缺少 AcroForm。已验证现有输入值保留、填写文字可见、打印副本画面一致，并在内存中测试新中文输入保存后可见；未操作用户的 Edge 页面。修复后的个人材料仅在本地保留，不提交。待办：继续填写修复版，保存后检查打印预览。
+
+## 验证命令
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File tools/Validate-Context.ps1
