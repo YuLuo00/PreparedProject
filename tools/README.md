@@ -23,7 +23,17 @@ python tools/travel_cdp_probe.py close <targetId>
 
 `hover-refund`是旧川航页面的专用选择器，页面变化可能失效；先读当前DOM，不要把它当所有航司通用退票查询。`shot`会向指定路径写图片，使用新文件名。
 
-## 仓库资料验证
+## 签证申请表出生日期字符限制修复（2026-12-01）
+
+[fix_pdf_birth_date_limit.py](fix_pdf_birth_date_limit.py) 使用本机 PyMuPDF，把申请表中出生日期栏的8字符限制改为10，使其能完整输入 `DD/MM/YYYY`。同时调整存在的 XFA 模板限制，保存为新文件，验证其他字段内容、页面显示和原文件保持一致。
+
+```powershell
+python tools/fix_pdf_birth_date_limit.py "原申请表.pdf" "申请表-出生日期修正版.pdf"
+```
+
+必须指定尚不存在的输出文件。填写后的申请表含个人信息，保留本地即可，不纳入 Git 提交。来源：2026-12-01检查旅行社提供的申请表，出生日期栏及其 XFA 模板均设为8字符，而日期提示为日/月/年。待办：使用修正版填写并在打印预览中核对完整日期。
+
+## 仓库资料验证命令
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File tools/Validate-Context.ps1
