@@ -45,7 +45,17 @@ python tools/fix_pdf_form_appearance.py "原表.pdf" "表单-显示修复版.pdf
 
 输出路径必须尚不存在。来源：2026-12-01检查已保存的紧急联系人表，姓名、关系字段有值，但显示层为空且缺少 AcroForm。已验证现有输入值保留、填写文字可见、打印副本画面一致，并在内存中测试新中文输入保存后可见；未操作用户的 Edge 页面。修复后的个人材料仅在本地保留，不提交。待办：继续填写修复版，保存后检查打印预览。
 
-## 验证命令
+## 申请表已确认内容整理（2026-12-01）
+
+[complete_visa_application.py](complete_visa_application.py) 按用户授权原地处理申请表：保留原日期含义，出生日期与护照有效期加日/月/年分隔符，CHN改为CHINA，无其他国籍改为“无”，按表内起止日期含首尾计算停留天数。实际雇主及行程日期不自动变更。依赖本机PyMuPDF和Windows宋体；修改前保存临时目录备份，验证其他字段值不变、第二页像素一致、修改字段可见后替换原文件。个人材料及备份不提交。
+
+```powershell
+python tools/complete_visa_application.py "docs/3801386746日本申请表单次(2).pdf"
+```
+
+来源：用户2026-12-01明确要求以原名PDF为准原地修复，随后授权处理其待完善内容；字段值与旅行社示例核对。该命令会修改指定文件，请先保存并退出该文件的编辑页面，避免旧页面覆盖修改。
+
+## 仓库验证命令
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File tools/Validate-Context.ps1
