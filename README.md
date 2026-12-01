@@ -38,6 +38,7 @@
 | `trip/Hotel-Route-20261123.md`、`trip/Flight-Fares-20261123.md` | 旧日期住宿/机票证据，不能直接用于新日期购买 |
 | `trip/*.svg`、`trip/*.png` | 地图与航班/退票截图；地理位置参考，旧时刻与价格不自动沿用 |
 | `trip/backups/` | 旧方案原始备份，仅历史检索，不进入当前预算 |
+| `docs/签证材料勾选清单.md` | 逐申请人准备日本签证材料；商家清单与官方/个案待确认项分开列出 |
 | `skills/flight-fare-search/SKILL.md` | 机票比较与证据记录方法，原样归档 |
 | `skills/debug-chrome/SKILL.md` | 用户现有 Debug Chrome 操作经验，原样归档 |
 | `tools/` | 实际查价用过的 CDP 辅助脚本及本地材料验证工具 |
