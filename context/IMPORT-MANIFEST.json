@@ -73,7 +73,9 @@
       "destination": "trip/Japan-Trip-2026-Christmas.md",
       "bytes": 66255,
       "sha256": "0b1d1d5844bcd116b9cf914cad72ede8ac3491c7261ea6864099097c5070b95a",
-      "copyMatches": true
+      "copyMatches": true,
+      "repositorySha256": "6f6db51ba5402bce68285402856b971ceda05c5a1e5d05e0a1aebecf546367ea",
+      "maintenance": "2026-12-11: Intentional current-plan header updates from user conversation: possible Dec 18 departure, unresolved ski resort, and user's visa approval. Original import sha256/bytes describe the unchanged migration snapshot; source and historical backup untouched."
     },
     {
       "source": "C:\\Users\\yubizhan\\Documents\\tokyo\\Japan-Trip-Route-Map.svg",
