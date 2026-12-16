@@ -4,6 +4,7 @@
 
 - 本分支仅用于旅行资料，原 PreparedProject 代码在 `dev`，不复制到本分支。
 - 先读 `README.md`、`context/CURRENT.md`、`context/BUDGET.md`，再按任务读取主计划与日期查询记录。
+- 查住宿先按房源ID检索 `trip/Airbnb-Property-Index.md`，复用旧证据，只核未完成项及必要动态报价；每次新查或用户反馈同步该索引，不能把历史摘录当当前已审核结论。
 - 当前持久化目录是这个仓库。旧 `C:\Users\yubizhan\Documents\tokyo` 是迁入来源，默认不再双写。
 - 工作区上级工作类 Mainline/Gerrit 记录与本旅行任务无关，不引入旅行上下文。
 

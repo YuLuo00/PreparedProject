@@ -29,6 +29,8 @@
 
 ## 文件导航
 
+住宿先查[房源排查总索引](trip/Airbnb-Property-Index.md)：按房源ID去重、复用已知结论；2026-12-16[等待检查收藏夹逐套排查](trip/Airbnb-Waiting-Check-20261216.md)覆盖当时全部5项。历史摘录不等于当前报价或全面审核完成。
+
 2026-12-16住宿归档：[Airbnb全部收藏及展示价](trip/Airbnb-Wishlist-20261216.md) → [独享与共用设施审核](trip/Airbnb-Privacy-Audit-20261216.md) → [逐套评价风险表（房源名称可点击）](trip/Airbnb-Review-Audit-20261216.md)。这是查询快照与初筛，不代表已预订或全部风险已排清。
 
 | 路径 | 用途 |
