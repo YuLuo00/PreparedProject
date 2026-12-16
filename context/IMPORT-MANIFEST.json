@@ -74,7 +74,8 @@
       "bytes": 66255,
       "sha256": "0b1d1d5844bcd116b9cf914cad72ede8ac3491c7261ea6864099097c5070b95a",
       "copyMatches": true,
-        "repositorySha256": "aba904a35b6b91281d4ee4d255bedcd48a8fddffcb63dff15d31fe0df2c4d23d",
+        "repositorySha256": "8aec462d7b0785b9f18be4a9f643d480d71c5df9a649746a66e66f789fa67d20",
+        "maintenance20261217": "User requested Tokyo stage itinerary using provisional Shitamachi house 1472346774041078992. Added current itinerary entry at top only: Dec 22 arrival, Dec 23 rest and west-side activities, Dec 24 kimono and tower-view dinner, Dec 25 Disney, Dec 26 Hokkaido transfer. No booking or new operational verification; original source, sha256 and backups unchanged.",
         "maintenance20261216": "Intentional append from user conversation: Yuko Urayasu promoted to shortlist, not booked; two bedrooms shown on listing floor plan, exterior and exclusive access unverified; Kitasenju shared-bedroom limitation; Oceans302 secondary visual option. Source and original backup unchanged; original sha256 retained. Repository hash updated after EOF whitespace check.",
       "maintenance": "2026-12-11: Intentional current-plan header updates from user conversation: possible Dec 18 departure, unresolved ski resort, and user's visa approval. 2026-12-14: Added user-confirmed Dec 20 Chengdu gathering, Dec 22 Japan departure, Dec 31 return and link to verified flight candidates; Dec 26 transfer remains provisional. Original import sha256/bytes describe the unchanged migration snapshot; source and historical backup untouched."
     },
