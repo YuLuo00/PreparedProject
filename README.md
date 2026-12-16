@@ -29,6 +29,8 @@
 
 ## 文件导航
 
+2026-12-16住宿归档：[Airbnb全部收藏及展示价](trip/Airbnb-Wishlist-20261216.md) → [独享与共用设施审核](trip/Airbnb-Privacy-Audit-20261216.md) → [逐套评价风险表（房源名称可点击）](trip/Airbnb-Review-Audit-20261216.md)。这是查询快照与初筛，不代表已预订或全部风险已排清。
+
 | 路径 | 用途 |
 |---|---|
 | `context/` | 新 session 优先读取的当前状态、预算及迁入来源 |
