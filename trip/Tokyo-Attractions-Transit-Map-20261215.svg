@@ -12,4 +12,14 @@
 <path d="M8,-9 L0,7 L16,7 Z" fill="#2166ac" stroke="#fff" stroke-width="2"/><text x="25" y="5">机场</text><circle cx="120" cy="0" r="6" fill="#dc6b35" stroke="#fff" stroke-width="2"/><circle cx="500" cy="0" r="6" fill="#64748b" stroke="#fff" stroke-width="2"/><text x="513" y="5">位置参考（非游玩点）</text><text x="133" y="5">计划地点</text><path d="M260,-7 L267,0 L260,7 L253,0 Z" fill="#64748b" stroke="#fff" stroke-width="2"/><text x="276" y="5">可选地点</text><line x1="390" y1="0" x2="430" y2="0" stroke="#84909e" stroke-width="2" stroke-dasharray="5 4"/><text x="438" y="5">JR / 私铁 / 单轨 / 百合鸥（灰线；京叶线为方向简化）</text></g>
 <text x="70" y="1585" font-size="12" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#64748b">线路站点坐标：Metroly / OpenStreetMap，2026-11-12。站点间以直线串接便于读图，轨道曲线已简化；京叶线为东京站至舞滨的方向参考，不可用于导航。</text>
 <text x="70" y="1608" font-size="12" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#64748b">景点坐标用于地图定位；参宫桥点代表区域，具体动漫道口未核定；台场花火是备选，是否安排需看最终东京停留日。</text>
+<!-- 2026-12-16: kimono photo candidates; approximate WGS84 locations, not navigation. -->
+<g id="kimono-photo-candidates" font-family="Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#b91c5c" stroke-linejoin="round">
+<circle cx="930" cy="709" r="4" fill="#b91c5c"/>
+<text x="941" y="714" font-size="14">玫红：和服拍照候选（非必去）</text>
+<g><title>浅草寺：台东区，浅草；沿用地图原景点坐标</title><circle cx="788.49" cy="916.23" r="5" stroke="#fff" stroke-width="1.5"/><path d="M788.49 916.23 L813 899" fill="none" stroke="#b91c5c" stroke-width="1"/><text x="817" y="899" font-size="15">浅草寺</text></g>
+<g><title>神乐坂：新宿区，标记以善国寺周边街区为代表，约35.7009N 139.7352E</title><circle cx="579.4" cy="965.6" r="5" stroke="#fff" stroke-width="1.5"/><path d="M579.4 965.6 L560 944" fill="none" stroke="#b91c5c" stroke-width="1"/><text x="508" y="940" font-size="15">神乐坂</text></g>
+<g><title>谷中银座：台东区，日暮里西侧；约35.7276N 139.7654E</title><circle cx="684.1" cy="851.6" r="5" stroke="#fff" stroke-width="1.5"/><path d="M684.1 851.6 L697 831" fill="none" stroke="#b91c5c" stroke-width="1"/><text x="700" y="828" font-size="15">谷中银座</text></g>
+<g><title>根津神社：文京区；约35.7202N 139.7608E，与谷中银座分别标点，不代表同一地点</title><circle cx="668.1" cy="883.2" r="5" stroke="#fff" stroke-width="1.5"/><path d="M668.1 883.2 L648 866" fill="none" stroke="#b91c5c" stroke-width="1"/><text x="585" y="862" font-size="15">根津神社</text></g>
+<g><title>滨离宫恩赐庭园：中央区，东京湾侧；约35.6595N 139.7636E</title><circle cx="677.8" cy="1142.3" r="5" stroke="#fff" stroke-width="1.5"/><path d="M677.8 1142.3 L697 1161" fill="none" stroke="#b91c5c" stroke-width="1"/><text x="701" y="1174" font-size="15">滨离宫恩赐庭园</text></g>
+</g>
 </svg>
