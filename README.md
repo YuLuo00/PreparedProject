@@ -47,6 +47,7 @@
 | `docs/签证材料勾选清单.md` | 逐申请人准备日本签证材料；商家清单与官方/个案待确认项分开列出 |
 | `skills/flight-fare-search/SKILL.md` | 机票比较与证据记录方法，原样归档 |
 | `skills/debug-chrome/SKILL.md` | 用户现有 Debug Chrome 操作经验，原样归档 |
+| `skills/taxi-reimbursement/SKILL.md` | 用户授权归档的通用打车报销整理规则；不含原始报销资料或个人财务明细 |
 | `tools/` | 实际查价用过的 CDP 辅助脚本及本地材料验证工具 |
 
 `trip/flight-fare-search/SKILL.md` 是迁入目录自带的原始副本；操作时以 `skills/flight-fare-search/SKILL.md` 为入口，避免以后维护出两个不同版本。
